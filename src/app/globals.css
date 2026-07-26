@@ -1,0 +1,8 @@
+:root { color-scheme: light; }
+body { background: #f8f9fa; }
+.product-image { height: 220px; object-fit: cover; }
+.favorite-image { width: 100%; height: 180px; object-fit: cover; }
+.detail-image { width: 100%; height: 100%; min-height: 420px; object-fit: cover; }
+.clickable { cursor: pointer; transition: opacity .2s ease; }
+.clickable:hover { opacity: .85; }
+.auth-card { max-width: 460px; margin-top: 5rem; }
